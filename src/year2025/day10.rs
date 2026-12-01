@@ -2,7 +2,7 @@ use ahash::{AHashMap, AHashSet};
 use rayon::prelude::*;
 
 use crate::traits::Day;
-use std::{fs, u16};
+use std::fs;
 
 pub struct Day10 {
     lines: Vec<String>,
