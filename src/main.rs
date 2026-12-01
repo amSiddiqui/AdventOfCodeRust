@@ -3,9 +3,10 @@ use aoc::traits::Day;
 use aoc::year2023;
 use aoc::year2024;
 use aoc::year2025;
+use aoc::year2026;
 use std::time::Instant;
 
-const VALID_YEARS: [u32; 3] = [2023, 2024, 2025];
+const VALID_YEARS: [u32; 4] = [2023, 2024, 2025, 2026];
 
 
 /// Advent of code solutions
@@ -104,6 +105,9 @@ fn main() {
         (2025, 9) => Box::new(year2025::day9::Day9::new()),
         (2025, 10) => Box::new(year2025::day10::Day10::new()),
         (2025, 11) => Box::new(year2025::day11::Day11::new()),
+        (2025, 12) => Box::new(year2025::day12::Day12::new()),
+
+        (2026, 1) => Box:: new(year2026::day1::Day1::new()),
 
         _ => panic!("Solution for day {} and year {} is not implemented yet", args.day, args.year),
     };
