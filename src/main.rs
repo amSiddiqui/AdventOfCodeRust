@@ -108,6 +108,7 @@ fn main() {
         (2025, 12) => Box::new(year2025::day12::Day12::new()),
 
         (2026, 1) => Box:: new(year2026::day1::Day1::new()),
+        (2026, 2) => Box:: new(year2026::day2::Day2::new()),
 
         _ => panic!("Solution for day {} and year {} is not implemented yet", args.day, args.year),
     };
