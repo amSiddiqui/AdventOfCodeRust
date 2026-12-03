@@ -1,6 +1,6 @@
 use std::{
     collections::{HashMap, HashSet},
-    fs, usize,
+    fs,
 };
 
 use crate::traits::Day;

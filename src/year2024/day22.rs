@@ -1,4 +1,4 @@
-use std::{fs, u8};
+use std::fs;
 
 use crate::traits::Day;
 use ahash::{HashMap, HashSet, RandomState};

@@ -1,4 +1,4 @@
-use std::{collections::{HashMap, HashSet}, fs, u64};
+use std::{collections::{HashMap, HashSet}, fs};
 
 use crate::traits::Day;
 

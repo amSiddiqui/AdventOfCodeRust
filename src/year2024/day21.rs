@@ -1,6 +1,6 @@
 use crate::traits::Day;
 use ahash::HashMap;
-use std::{fs, hash::Hash, u8};
+use std::{fs, hash::Hash};
 
 // A -> 0
 // > -> 1

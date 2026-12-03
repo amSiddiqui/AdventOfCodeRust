@@ -1,6 +1,6 @@
 use crate::traits::Day;
 use regex::Regex;
-use std::{fs, usize};
+use std::fs;
 
 pub struct Day3 {
     line: String,
